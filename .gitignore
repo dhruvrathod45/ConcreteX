@@ -1,0 +1,47 @@
+# .gitignore for Concrete Strength Predictor
+
+# Model artifacts (large files, regenerable)
+models/
+*.joblib
+*.pkl
+
+# Build artifacts
+dist/
+build/
+*.spec
+ConcreteStrengthPredictor_Distribution/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Test outputs
+test_output/
+predictions_*.csv
+
+# Temporary files
+*.tmp
+*.bak
